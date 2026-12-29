@@ -1,0 +1,1068 @@
+{
+  "configVersion": 1,
+  "site": {
+    "id": "demo-park-event",
+    "title": "시민공원 야외 행사장",
+    "brandTitle": "시민공원 행사장",
+    "brandTagline": "AR 이정표",
+    "heroTitle": "시민공원",
+    "heroAccent": "야외 행사장",
+    "heroTail": "데모",
+    "mapHeading": "시민공원 행사장",
+    "htmlTitle": "시민공원 야외 행사장 AR 이정표 · WebAR 길찾기 오픈 v7.2.1",
+    "description": "site-config.json 하나만 바꿔 끼우는 두 번째 예시입니다. 시민공원 야외 행사장의 무대·푸드트럭·주차장 등 7곳을 안내합니다.",
+    "notice": "시민공원 야외 행사장은 예시용 가상 데이터입니다. 실제 행사장 좌표와 시설명으로 바꿔 사용하세요."
+  },
+  "map": {
+    "center": {
+      "lat": 37.5448,
+      "lng": 126.9852
+    },
+    "padMeters": 40,
+    "campusRadiusM": 2000,
+    "naverMap": {
+      "enabled": true,
+      "ncpKeyId": "",
+      "defaultStyle": "normal"
+    },
+    "zones": [
+      {
+        "id": "all",
+        "label": "🗺️ 전체 보기",
+        "toast": "행사장 전체를 한눈에 봅니다"
+      },
+      {
+        "id": "core",
+        "label": "🎪 행사장 중앙",
+        "center": {
+          "lat": 37.5447548,
+          "lng": 126.9852
+        },
+        "zoom": 2.2,
+        "toast": "행사장 중앙을 확대했어요"
+      },
+      {
+        "id": "market",
+        "label": "🛍️ 플리마켓 구역",
+        "ids": [
+          "market"
+        ],
+        "toast": "플리마켓 구역을 한눈에 봅니다"
+      }
+    ],
+    "decor": {
+      "plazaPreset": "stage",
+      "plazaRadiusM": 20,
+      "roads": [
+        [
+          [
+            -120,
+            60
+          ],
+          [
+            -80,
+            55
+          ],
+          [
+            -40,
+            40
+          ],
+          [
+            -20,
+            20
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            30,
+            -10
+          ],
+          [
+            55,
+            -15
+          ],
+          [
+            90,
+            -20
+          ]
+        ],
+        [
+          [
+            -20,
+            20
+          ],
+          [
+            0,
+            -5
+          ],
+          [
+            0,
+            -30
+          ],
+          [
+            0,
+            -90
+          ]
+        ],
+        [
+          [
+            40,
+            25
+          ],
+          [
+            55,
+            -15
+          ],
+          [
+            60,
+            -55
+          ],
+          [
+            60,
+            -100
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          [
+            -40,
+            40
+          ],
+          [
+            -20,
+            20
+          ],
+          [
+            -20,
+            -5
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            40,
+            25
+          ]
+        ],
+        [
+          [
+            0,
+            5
+          ],
+          [
+            30,
+            -10
+          ],
+          [
+            55,
+            -15
+          ]
+        ],
+        [
+          [
+            -80,
+            55
+          ],
+          [
+            -40,
+            40
+          ]
+        ]
+      ],
+      "forests": [
+        [
+          [
+            -140,
+            -60
+          ],
+          [
+            -90,
+            -50
+          ],
+          [
+            -80,
+            -100
+          ],
+          [
+            -120,
+            -130
+          ],
+          [
+            -150,
+            -90
+          ]
+        ],
+        [
+          [
+            100,
+            -70
+          ],
+          [
+            130,
+            -60
+          ],
+          [
+            140,
+            -10
+          ],
+          [
+            110,
+            20
+          ],
+          [
+            90,
+            -20
+          ]
+        ]
+      ],
+      "parks": []
+    }
+  },
+  "defaultPreset": "gate",
+  "defaultHeading": 10,
+  "storageKey": "webar-wayfinder-open-v7-demo-park",
+  "placeGroups": {},
+  "clusters": [],
+  "presets": [
+    {
+      "id": "gate",
+      "name": "정문 입구",
+      "sub": "안내부스 앞",
+      "lat": 37.5442934,
+      "lng": 126.9847468,
+      "src": "demo",
+      "head": 10
+    },
+    {
+      "id": "stage",
+      "name": "무대 앞 광장",
+      "sub": "공연 관람석 앞",
+      "lat": 37.5447095,
+      "lng": 126.9852,
+      "src": "demo",
+      "head": 350
+    }
+  ],
+  "places": [
+    {
+      "id": "info",
+      "name": "정문 안내부스",
+      "tag": "운영 10:00~20:00",
+      "badge": "행사장 · 정문 안내부스 · 운영 10:00~20:00",
+      "desc": "행사 안내 · 리플릿 배부 · 분실물 보관",
+      "icon": "🛎️",
+      "lp": "t",
+      "cat": "guide",
+      "zone": "core",
+      "lat": 37.5444381,
+      "lng": 126.9847468,
+      "src": "demo",
+      "accent": "#22d3ee",
+      "w": 20,
+      "h": 14,
+      "style": "cafe",
+      "fp": {
+        "w": 20,
+        "h": 14,
+        "rot": 0
+      }
+    },
+    {
+      "id": "stage",
+      "name": "메인 무대",
+      "tag": "18:00 헤드라이너",
+      "badge": "행사장 · 메인 무대 · 18:00 헤드라이너",
+      "desc": "메인 무대 · 공연 18:00~21:00",
+      "icon": "🎤",
+      "lp": "b",
+      "cat": "stage",
+      "zone": "core",
+      "lat": 37.5450714,
+      "lng": 126.9852,
+      "src": "demo",
+      "accent": "#f472b6",
+      "w": 46,
+      "h": 16,
+      "style": "stage",
+      "fp": {
+        "w": 52,
+        "h": 20,
+        "rot": 0
+      }
+    },
+    {
+      "id": "food",
+      "name": "푸드트럭 존",
+      "tag": "12대 운영",
+      "badge": "행사장 · 푸드트럭 존 · 12대 운영",
+      "desc": "푸드트럭 12대 · 야외 테이블 200석",
+      "icon": "🚚",
+      "lp": "t",
+      "cat": "food",
+      "zone": "core",
+      "lat": 37.5449357,
+      "lng": 126.9858231,
+      "src": "demo",
+      "accent": "#fb923c",
+      "w": 34,
+      "h": 18,
+      "style": "food",
+      "fp": {
+        "w": 34,
+        "h": 18,
+        "rot": 0
+      }
+    },
+    {
+      "id": "rest",
+      "name": "간이 화장실",
+      "tag": "무장애 2실",
+      "badge": "행사장 · 간이 화장실 · 무장애 2실",
+      "desc": "간이 화장실 · 무장애 화장실 2실 · 수유실",
+      "icon": "🚻",
+      "lp": "r",
+      "cat": "facility",
+      "zone": "core",
+      "lat": 37.5445738,
+      "lng": 126.9856532,
+      "src": "demo",
+      "accent": "#34d399",
+      "w": 14,
+      "h": 12,
+      "style": "default",
+      "fp": {
+        "w": 14,
+        "h": 12,
+        "rot": 0
+      },
+      "sm": true
+    },
+    {
+      "id": "parking",
+      "name": "임시 주차장",
+      "tag": "300면",
+      "badge": "행사장 · 임시 주차장 · 300면",
+      "desc": "임시 주차장 300면 · 셔틀 승강장",
+      "icon": "🅿️",
+      "lp": "t",
+      "cat": "parking",
+      "zone": "core",
+      "lat": 37.5443024,
+      "lng": 126.9842936,
+      "src": "demo",
+      "accent": "#67e8f9",
+      "w": 34,
+      "h": 24,
+      "style": "default",
+      "fp": {
+        "w": 48,
+        "h": 32,
+        "rot": 0
+      },
+      "sm": true
+    },
+    {
+      "id": "lawn",
+      "name": "잔디광장",
+      "tag": "돗자리 구역",
+      "badge": "행사장 · 잔디광장 · 돗자리 구역",
+      "desc": "피크닉 잔디광장 · 돗자리 대여",
+      "icon": "🌿",
+      "lp": "t",
+      "cat": "lawn",
+      "zone": "core",
+      "lat": 37.5448452,
+      "lng": 126.9849734,
+      "src": "demo",
+      "accent": "#4ade80",
+      "w": 44,
+      "h": 22,
+      "style": "default",
+      "fp": {
+        "w": 44,
+        "h": 22,
+        "rot": 0
+      }
+    },
+    {
+      "id": "market",
+      "name": "플리마켓 존",
+      "tag": "토·일 운영",
+      "badge": "행사장 · 플리마켓 존 · 토·일 운영",
+      "desc": "플리마켓 30팀 · 토·일 12:00~19:00",
+      "icon": "🎪",
+      "lp": "b",
+      "cat": "market",
+      "zone": "market",
+      "lat": 37.5452976,
+      "lng": 126.9858798,
+      "src": "demo",
+      "accent": "#a78bfa",
+      "w": 34,
+      "h": 20,
+      "style": "tent",
+      "fp": {
+        "w": 34,
+        "h": 20,
+        "rot": 0
+      }
+    }
+  ],
+  "quickChips": [
+    {
+      "id": "info",
+      "label": "정문 안내부스"
+    },
+    {
+      "id": "stage",
+      "label": "메인 무대"
+    },
+    {
+      "id": "food",
+      "label": "푸드트럭 존"
+    },
+    {
+      "id": "rest",
+      "label": "간이 화장실"
+    },
+    {
+      "id": "parking",
+      "label": "임시 주차장"
+    },
+    {
+      "id": "lawn",
+      "label": "잔디광장"
+    },
+    {
+      "id": "market",
+      "label": "플리마켓 존"
+    }
+  ],
+  "destChips": [
+    {
+      "id": "all",
+      "label": "전체 보기"
+    },
+    {
+      "id": "stage",
+      "label": "메인 무대"
+    },
+    {
+      "id": "food",
+      "label": "푸드트럭 존"
+    },
+    {
+      "id": "rest",
+      "label": "간이 화장실"
+    },
+    {
+      "id": "market",
+      "label": "플리마켓 존"
+    }
+  ],
+  "indoorSigns": {
+    "booth": {
+      "name": "안내부스 입간판",
+      "location": "정문 안내부스 옆",
+      "marker": "PARK-INFO-01",
+      "conf": 96,
+      "boardTitle": "행사장 안내",
+      "boardRows": [
+        [
+          "↑",
+          "메인 무대 · 잔디광장"
+        ],
+        [
+          "→",
+          "푸드트럭 존 · 플리마켓"
+        ],
+        [
+          "←",
+          "임시 주차장 · 화장실"
+        ]
+      ],
+      "arrows": [
+        {
+          "arrow": "↑",
+          "main": "메인 무대 90m",
+          "sub": "중앙 산책로 직진",
+          "pos": {
+            "x": 50,
+            "y": 43
+          },
+          "accent": "cyan"
+        },
+        {
+          "arrow": "→",
+          "main": "푸드트럭 존 70m",
+          "sub": "오른쪽 길 따라",
+          "pos": {
+            "x": 68,
+            "y": 60
+          },
+          "accent": "orange",
+          "small": true
+        }
+      ]
+    }
+  },
+  "routeGraph": {
+    "version": 7,
+    "meta": {
+      "source": "샘플 보행로 그래프 — 실제 기관에서는 현장에 맞게 수정하세요 (관리자 ⚙️ 경로 편집)",
+      "updated": "2026-12-27",
+      "walkSpeedMpm": 75
+    },
+    "nodes": [
+      {
+        "id": "gate",
+        "name": "정문 입구",
+        "kind": "junction",
+        "lat": 37.544293,
+        "lng": 126.984747,
+        "note": "현재 위치 프리셋 · 정문 입구"
+      },
+      {
+        "id": "plaza",
+        "name": "무대 앞 광장",
+        "kind": "junction",
+        "lat": 37.54471,
+        "lng": 126.9852,
+        "note": "현재 위치 프리셋 · 무대 앞 광장"
+      },
+      {
+        "id": "rd_s_mid",
+        "name": "남측 산책로(중앙)",
+        "kind": "junction",
+        "lat": 37.544279,
+        "lng": 126.9852
+      },
+      {
+        "id": "rd_s_w",
+        "name": "남측 산책로(서)",
+        "kind": "junction",
+        "lat": 37.544279,
+        "lng": 126.984257
+      },
+      {
+        "id": "rd_s_e",
+        "name": "남측 산책로(동)",
+        "kind": "junction",
+        "lat": 37.544279,
+        "lng": 126.986215
+      },
+      {
+        "id": "rd_w1",
+        "name": "서측 산책로(남)",
+        "kind": "junction",
+        "lat": 37.544597,
+        "lng": 126.984257
+      },
+      {
+        "id": "rd_w2",
+        "name": "서측 산책로(중)",
+        "kind": "junction",
+        "lat": 37.544916,
+        "lng": 126.984257
+      },
+      {
+        "id": "rd_w3",
+        "name": "서측 산책로(북)",
+        "kind": "junction",
+        "lat": 37.545379,
+        "lng": 126.984257
+      },
+      {
+        "id": "rd_e2",
+        "name": "동측 산책로",
+        "kind": "junction",
+        "lat": 37.544945,
+        "lng": 126.986215
+      },
+      {
+        "id": "rd_e3",
+        "name": "동측 산책로(북)",
+        "kind": "junction",
+        "lat": 37.545524,
+        "lng": 126.986378
+      },
+      {
+        "id": "p_sw",
+        "name": "서측 광장길",
+        "kind": "path",
+        "lat": 37.544453,
+        "lng": 126.984656
+      },
+      {
+        "id": "p_e1",
+        "name": "푸드트럭 앞 갈림길",
+        "kind": "path",
+        "lat": 37.544655,
+        "lng": 126.985563
+      },
+      {
+        "id": "p_e2",
+        "name": "주차장 가는 길",
+        "kind": "path",
+        "lat": 37.544221,
+        "lng": 126.986016
+      },
+      {
+        "id": "parking_ent",
+        "name": "임시 주차장 입구",
+        "kind": "entrance",
+        "lat": 37.544302,
+        "lng": 126.984588,
+        "placeId": "parking",
+        "buildingId": "parking",
+        "short": "입구"
+      },
+      {
+        "id": "info_south",
+        "name": "정문 안내부스 남측 입구",
+        "kind": "entrance",
+        "lat": 37.544361,
+        "lng": 126.984747,
+        "placeId": "info",
+        "buildingId": "info",
+        "floor": 1,
+        "short": "남측 입구"
+      },
+      {
+        "id": "info_lobby",
+        "name": "정문 안내부스 로비",
+        "kind": "indoor",
+        "lat": 37.544438,
+        "lng": 126.984747,
+        "buildingId": "info",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "정문 쪽 입구 로비 · 행사장 안내데스크",
+        "checkpoint": true,
+        "defaultDest": "stage"
+      },
+      {
+        "id": "info_north",
+        "name": "정문 안내부스 북측 출구",
+        "kind": "entrance",
+        "lat": 37.544515,
+        "lng": 126.984747,
+        "placeId": "info",
+        "buildingId": "info",
+        "floor": 1,
+        "short": "북측 출구"
+      },
+      {
+        "id": "info_se",
+        "name": "안내부스 남동 모퉁이",
+        "kind": "junction",
+        "lat": 37.544257,
+        "lng": 126.984973
+      },
+      {
+        "id": "info_ne",
+        "name": "안내부스 북동 모퉁이",
+        "kind": "junction",
+        "lat": 37.544529,
+        "lng": 126.985019
+      },
+      {
+        "id": "stage_ent",
+        "name": "메인 무대 남측 출입구(광장 방면)",
+        "kind": "entrance",
+        "lat": 37.544967,
+        "lng": 126.9852,
+        "placeId": "stage",
+        "buildingId": "stage",
+        "floor": 1,
+        "short": "남측 출입구"
+      },
+      {
+        "id": "stage_lobby",
+        "name": "메인 무대 1층 로비(대기실 앞)",
+        "kind": "indoor",
+        "lat": 37.545071,
+        "lng": 126.9852,
+        "buildingId": "stage",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "무대 앞 로비 · 무대 뒤 출구 방향",
+        "checkpoint": true,
+        "defaultDest": "market"
+      },
+      {
+        "id": "stage_back",
+        "name": "메인 무대 북측 출구(플리마켓 방면)",
+        "kind": "entrance",
+        "lat": 37.545175,
+        "lng": 126.9852,
+        "placeId": "stage",
+        "buildingId": "stage",
+        "floor": 1,
+        "short": "북측 출구"
+      },
+      {
+        "id": "stage_se",
+        "name": "무대 남동 모퉁이",
+        "kind": "junction",
+        "lat": 37.544872,
+        "lng": 126.985585
+      },
+      {
+        "id": "stage_ne",
+        "name": "무대 북동 모퉁이",
+        "kind": "junction",
+        "lat": 37.545307,
+        "lng": 126.985653
+      },
+      {
+        "id": "lawn_ent",
+        "name": "잔디광장 입구",
+        "kind": "entrance",
+        "lat": 37.544868,
+        "lng": 126.984973,
+        "placeId": "lawn",
+        "buildingId": "lawn",
+        "short": "입구"
+      },
+      {
+        "id": "food_ent",
+        "name": "푸드트럭 존 입구",
+        "kind": "entrance",
+        "lat": 37.544841,
+        "lng": 126.985766,
+        "placeId": "food",
+        "buildingId": "food",
+        "short": "입구"
+      },
+      {
+        "id": "rest_north",
+        "name": "간이 화장실 입구",
+        "kind": "entrance",
+        "lat": 37.544642,
+        "lng": 126.985653,
+        "placeId": "rest",
+        "buildingId": "rest",
+        "short": "입구"
+      },
+      {
+        "id": "market_ent",
+        "name": "플리마켓 존 입구(서측)",
+        "kind": "entrance",
+        "lat": 37.545194,
+        "lng": 126.98571,
+        "placeId": "market",
+        "buildingId": "market",
+        "short": "입구"
+      },
+      {
+        "id": "market_e",
+        "name": "플리마켓 존 동측 출입구",
+        "kind": "entrance",
+        "lat": 37.545252,
+        "lng": 126.986095,
+        "placeId": "market",
+        "buildingId": "market",
+        "short": "동측 입구"
+      }
+    ],
+    "edges": [
+      {
+        "from": "gate",
+        "to": "rd_s_mid",
+        "kind": "walk",
+        "weight": 40.0
+      },
+      {
+        "from": "gate",
+        "to": "parking_ent",
+        "kind": "walk",
+        "weight": 14.1
+      },
+      {
+        "from": "parking_ent",
+        "to": "rd_s_w",
+        "kind": "walk",
+        "weight": 29.3
+      },
+      {
+        "from": "rd_s_w",
+        "to": "rd_s_mid",
+        "kind": "walk",
+        "weight": 83.1
+      },
+      {
+        "from": "rd_s_mid",
+        "to": "rd_s_e",
+        "kind": "walk",
+        "weight": 89.5
+      },
+      {
+        "from": "rd_s_e",
+        "to": "rd_e2",
+        "kind": "walk",
+        "weight": 74.1
+      },
+      {
+        "from": "rd_e2",
+        "to": "market_e",
+        "kind": "walk",
+        "weight": 35.7
+      },
+      {
+        "from": "rd_e2",
+        "to": "stage_se",
+        "kind": "walk",
+        "weight": 56.1
+      },
+      {
+        "from": "rd_e2",
+        "to": "rd_e3",
+        "kind": "walk",
+        "weight": 66.0
+      },
+      {
+        "from": "rd_e3",
+        "to": "market_e",
+        "kind": "walk",
+        "weight": 39.2
+      },
+      {
+        "from": "rd_s_w",
+        "to": "rd_w1",
+        "kind": "walk",
+        "weight": 35.4
+      },
+      {
+        "from": "rd_w1",
+        "to": "rd_w2",
+        "kind": "walk",
+        "weight": 35.5
+      },
+      {
+        "from": "rd_w2",
+        "to": "rd_w3",
+        "kind": "walk",
+        "weight": 51.5
+      },
+      {
+        "from": "rd_w1",
+        "to": "p_sw",
+        "kind": "walk",
+        "weight": 38.7
+      },
+      {
+        "from": "p_sw",
+        "to": "plaza",
+        "kind": "walk",
+        "weight": 55.8
+      },
+      {
+        "from": "plaza",
+        "to": "rd_s_mid",
+        "kind": "walk",
+        "weight": 47.9
+      },
+      {
+        "from": "plaza",
+        "to": "p_e1",
+        "kind": "walk",
+        "weight": 32.6
+      },
+      {
+        "from": "p_e1",
+        "to": "p_e2",
+        "kind": "walk",
+        "weight": 62.6
+      },
+      {
+        "from": "p_e2",
+        "to": "rd_s_e",
+        "kind": "walk",
+        "weight": 18.7
+      },
+      {
+        "from": "p_e1",
+        "to": "food_ent",
+        "kind": "walk",
+        "weight": 27.4
+      },
+      {
+        "from": "p_e1",
+        "to": "rest_north",
+        "kind": "walk",
+        "weight": 8.1
+      },
+      {
+        "from": "p_e1",
+        "to": "lawn_ent",
+        "kind": "walk",
+        "weight": 57.2
+      },
+      {
+        "from": "plaza",
+        "to": "lawn_ent",
+        "kind": "walk",
+        "weight": 26.6
+      },
+      {
+        "from": "lawn_ent",
+        "to": "stage_ent",
+        "kind": "walk",
+        "weight": 22.8
+      },
+      {
+        "from": "plaza",
+        "to": "stage_ent",
+        "kind": "walk",
+        "weight": 28.6
+      },
+      {
+        "from": "plaza",
+        "to": "stage_se",
+        "kind": "walk",
+        "weight": 38.4
+      },
+      {
+        "from": "stage_se",
+        "to": "stage_ne",
+        "kind": "walk",
+        "weight": 48.7
+      },
+      {
+        "from": "stage_ne",
+        "to": "market_ent",
+        "kind": "walk",
+        "weight": 13.5
+      },
+      {
+        "from": "stage_back",
+        "to": "market_ent",
+        "kind": "walk",
+        "weight": 45.0
+      },
+      {
+        "from": "gate",
+        "to": "info_south",
+        "kind": "walk",
+        "weight": 7.6
+      },
+      {
+        "from": "gate",
+        "to": "info_se",
+        "kind": "walk",
+        "weight": 20.3
+      },
+      {
+        "from": "info_se",
+        "to": "info_ne",
+        "kind": "walk",
+        "weight": 30.5
+      },
+      {
+        "from": "info_ne",
+        "to": "plaza",
+        "kind": "walk",
+        "weight": 25.7
+      },
+      {
+        "from": "info_north",
+        "to": "plaza",
+        "kind": "walk",
+        "weight": 45.4
+      },
+      {
+        "from": "rd_w3",
+        "to": "info_se",
+        "kind": "walk",
+        "weight": 139.8
+      },
+      {
+        "from": "info_south",
+        "to": "info_lobby",
+        "kind": "indoor_pass",
+        "weight": 8.6,
+        "label": "안내부스 남측 입구 → 로비"
+      },
+      {
+        "from": "info_lobby",
+        "to": "info_north",
+        "kind": "indoor_pass",
+        "weight": 8.6,
+        "label": "안내부스 로비 → 북측 출구"
+      },
+      {
+        "from": "stage_ent",
+        "to": "stage_lobby",
+        "kind": "indoor_pass",
+        "weight": 11.6,
+        "label": "무대 남측 출입구 → 로비"
+      },
+      {
+        "from": "stage_lobby",
+        "to": "stage_back",
+        "kind": "indoor_pass",
+        "weight": 11.6,
+        "label": "무대 로비 → 북측 출구"
+      }
+    ]
+  },
+  "indoorCheckpoints": [
+    {
+      "id": "info_lobby",
+      "name": "정문 안내부스 로비",
+      "buildingId": "info",
+      "floor": 1,
+      "lat": 37.544438,
+      "lng": 126.984747,
+      "nodeId": "info_lobby",
+      "instructions": "정문 안내부스 로비입니다. 북측 출구로 나가면 무대 앞 광장이 45m 앞입니다.",
+      "nextEdges": [
+        {
+          "to": "info_north",
+          "turn": "직진",
+          "hint": "북측 출구 8m"
+        },
+        {
+          "to": "info_south",
+          "turn": "뒤로",
+          "hint": "정문 쪽 출구 8m"
+        }
+      ],
+      "defaultDest": "stage"
+    },
+    {
+      "id": "stage_lobby",
+      "name": "메인 무대 1층 로비",
+      "buildingId": "stage",
+      "floor": 1,
+      "lat": 37.545071,
+      "lng": 126.9852,
+      "nodeId": "stage_lobby",
+      "instructions": "메인 무대 1층 로비입니다. 북측 출구로 나가면 플리마켓 존 방면입니다.",
+      "nextEdges": [
+        {
+          "to": "stage_back",
+          "turn": "직진",
+          "hint": "북측 출구 11m"
+        },
+        {
+          "to": "stage_ent",
+          "turn": "뒤로",
+          "hint": "남측 출입구 11m"
+        }
+      ],
+      "defaultDest": "market"
+    }
+  ]
+}

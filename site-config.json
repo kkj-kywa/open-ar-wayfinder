@@ -1,0 +1,2281 @@
+{
+  "configVersion": 1,
+  "site": {
+    "id": "sample-campus",
+    "title": "샘플 캠퍼스",
+    "brandTitle": "샘플 캠퍼스",
+    "brandTagline": "AR 이정표",
+    "heroTitle": "샘플 캠퍼스",
+    "heroAccent": "AR 이정표",
+    "heroTail": "오픈 데모",
+    "mapHeading": "샘플 캠퍼스",
+    "htmlTitle": "샘플 캠퍼스 AR 이정표 · WebAR 길찾기 오픈 v7.2.1",
+    "description": "기관·행사장·공원·대학 캠퍼스 어디서나 쓰는 화이트라벨 WebAR 길찾기 엔진(오픈 v7.2.1)의 샘플 데모입니다. site-config.json만 바꾸면 같은 화면에 우리 기관의 시설과 좌표를 그대로 넣을 수 있습니다.",
+    "notice": "샘플 캠퍼스는 실제 장소가 아닌 가상의 데모 데이터입니다. 좌표도 서울 올림픽공원 인근을 기준으로 임의 설정한 가상 값이므로, 실제 운영 전에는 반드시 시설 좌표를 직접 확인하세요.",
+    "colors": {
+      "accent": "#22d3ee",
+      "accent2": "#67e8f9"
+    }
+  },
+  "map": {
+    "center": {
+      "lat": 37.5202,
+      "lng": 127.1215
+    },
+    "padMeters": 42,
+    "zoomMax": 5.0,
+    "labelZoom": 1.6,
+    "topUI": 196,
+    "campusRadiusM": 2500,
+    "naverMap": {
+      "enabled": true,
+      "ncpKeyId": "",
+      "defaultStyle": "normal"
+    },
+    "zones": [
+      {
+        "id": "all",
+        "label": "🗺️ 전체 보기",
+        "toast": "샘플 캠퍼스 전체 지도를 한눈에 봅니다"
+      },
+      {
+        "id": "core",
+        "label": "🏛️ 중앙 구역",
+        "center": {
+          "lat": 37.5204605,
+          "lng": 127.1215
+        },
+        "zoom": 2.15,
+        "toast": "중앙 구역을 확대했어요"
+      },
+      {
+        "id": "outer",
+        "label": "🌳 야외·전망 구역",
+        "ids": [
+          "stage",
+          "observatory"
+        ],
+        "toast": "야외·전망 구역을 한눈에 봅니다"
+      }
+    ],
+    "decor": {
+      "plazaPreset": "plaza",
+      "plazaRadiusM": 24,
+      "roads": [
+        [
+          [
+            -184.0,
+            57.6
+          ],
+          [
+            -121.6,
+            57.6
+          ],
+          [
+            -83.2,
+            57.6
+          ],
+          [
+            -62.4,
+            57.6
+          ],
+          [
+            -24.0,
+            57.6
+          ],
+          [
+            0.0,
+            57.6
+          ],
+          [
+            54.4,
+            57.6
+          ],
+          [
+            89.6,
+            57.6
+          ],
+          [
+            184.0,
+            57.6
+          ]
+        ],
+        [
+          [
+            89.6,
+            384.0
+          ],
+          [
+            89.6,
+            256.0
+          ],
+          [
+            89.6,
+            195.2
+          ],
+          [
+            89.6,
+            102.4
+          ],
+          [
+            89.6,
+            57.6
+          ]
+        ],
+        [
+          [
+            -83.2,
+            57.6
+          ],
+          [
+            -83.2,
+            22.4
+          ],
+          [
+            -83.2,
+            -12.8
+          ],
+          [
+            -83.2,
+            -64.0
+          ],
+          [
+            -83.2,
+            -176.0
+          ]
+        ],
+        [
+          [
+            -121.6,
+            80.0
+          ],
+          [
+            -121.6,
+            35.2
+          ],
+          [
+            -121.6,
+            -12.8
+          ],
+          [
+            -121.6,
+            -64.0
+          ]
+        ],
+        [
+          [
+            -121.6,
+            80.0
+          ],
+          [
+            -83.2,
+            80.0
+          ]
+        ],
+        [
+          [
+            -104.0,
+            -137.6
+          ],
+          [
+            -57.6,
+            -137.6
+          ],
+          [
+            -24.0,
+            -137.6
+          ],
+          [
+            0.0,
+            -134.4
+          ],
+          [
+            32.0,
+            -134.4
+          ],
+          [
+            80.0,
+            -134.4
+          ],
+          [
+            112.0,
+            -140.8
+          ],
+          [
+            118.4,
+            -160.0
+          ],
+          [
+            120.0,
+            -240.0
+          ]
+        ],
+        [
+          [
+            89.6,
+            57.6
+          ],
+          [
+            89.6,
+            -16.0
+          ],
+          [
+            89.6,
+            -96.0
+          ],
+          [
+            105.6,
+            -128.0
+          ],
+          [
+            118.4,
+            -147.2
+          ]
+        ],
+        [
+          [
+            0.0,
+            57.6
+          ],
+          [
+            0.0,
+            96.0
+          ],
+          [
+            0.0,
+            134.4
+          ],
+          [
+            0.0,
+            240.0
+          ],
+          [
+            0.0,
+            368.0
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          [
+            0.0,
+            22.4
+          ],
+          [
+            0.0,
+            -22.4
+          ],
+          [
+            0.0,
+            -64.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            22.4
+          ],
+          [
+            -32.0,
+            35.2
+          ],
+          [
+            -62.4,
+            16.0
+          ]
+        ],
+        [
+          [
+            0.0,
+            22.4
+          ],
+          [
+            32.0,
+            16.0
+          ],
+          [
+            54.4,
+            9.6
+          ]
+        ],
+        [
+          [
+            0.0,
+            22.4
+          ],
+          [
+            -48.0,
+            38.4
+          ],
+          [
+            -83.2,
+            22.4
+          ],
+          [
+            -121.6,
+            -12.8
+          ]
+        ],
+        [
+          [
+            0.0,
+            57.6
+          ],
+          [
+            0.0,
+            96.0
+          ],
+          [
+            0.0,
+            131.2
+          ]
+        ],
+        [
+          [
+            -57.6,
+            -92.8
+          ],
+          [
+            -32.0,
+            -80.0
+          ],
+          [
+            0.0,
+            -64.0
+          ]
+        ],
+        [
+          [
+            57.6,
+            -89.6
+          ],
+          [
+            28.8,
+            -76.8
+          ],
+          [
+            0.0,
+            -64.0
+          ]
+        ],
+        [
+          [
+            89.6,
+            102.4
+          ],
+          [
+            72.0,
+            64.0
+          ],
+          [
+            54.4,
+            9.6
+          ]
+        ],
+        [
+          [
+            89.6,
+            -16.0
+          ],
+          [
+            104.0,
+            -80.0
+          ],
+          [
+            118.4,
+            -147.2
+          ]
+        ],
+        [
+          [
+            -121.6,
+            35.2
+          ],
+          [
+            -121.6,
+            -12.8
+          ]
+        ],
+        [
+          [
+            -57.6,
+            -92.8
+          ],
+          [
+            -57.6,
+            -137.6
+          ]
+        ],
+        [
+          [
+            57.6,
+            -89.6
+          ],
+          [
+            80.0,
+            -112.0
+          ],
+          [
+            89.6,
+            -96.0
+          ]
+        ]
+      ],
+      "forests": [
+        [
+          [
+            -188.0,
+            -64.0
+          ],
+          [
+            -140.8,
+            -48.0
+          ],
+          [
+            -100.8,
+            -80.0
+          ],
+          [
+            -91.2,
+            -153.6
+          ],
+          [
+            -113.6,
+            -211.2
+          ],
+          [
+            -160.0,
+            -243.2
+          ],
+          [
+            -190.4,
+            -192.0
+          ]
+        ],
+        [
+          [
+            120.0,
+            -243.2
+          ],
+          [
+            136.0,
+            -160.0
+          ],
+          [
+            132.8,
+            -99.2
+          ],
+          [
+            148.8,
+            -51.2
+          ],
+          [
+            185.6,
+            -35.2
+          ],
+          [
+            188.8,
+            28.8
+          ],
+          [
+            153.6,
+            48.0
+          ],
+          [
+            120.0,
+            16.0
+          ],
+          [
+            110.4,
+            -67.2
+          ]
+        ],
+        [
+          [
+            121.6,
+            147.2
+          ],
+          [
+            177.6,
+            131.2
+          ],
+          [
+            185.6,
+            227.2
+          ],
+          [
+            137.6,
+            243.2
+          ],
+          [
+            104.0,
+            208.0
+          ],
+          [
+            102.4,
+            160.0
+          ]
+        ],
+        [
+          [
+            -185.6,
+            112.0
+          ],
+          [
+            -136.0,
+            96.0
+          ],
+          [
+            -120.0,
+            128.0
+          ],
+          [
+            -128.0,
+            208.0
+          ],
+          [
+            -169.6,
+            227.2
+          ],
+          [
+            -193.6,
+            176.0
+          ]
+        ]
+      ],
+      "parks": [
+        [
+          [
+            68.0,
+            73.6
+          ],
+          [
+            111.2,
+            73.6
+          ],
+          [
+            111.2,
+            131.2
+          ],
+          [
+            68.0,
+            131.2
+          ]
+        ]
+      ]
+    }
+  },
+  "defaultPreset": "plaza",
+  "defaultHeading": 350,
+  "storageKey": "webar-wayfinder-open-v7-sample-campus",
+  "placeGroups": {
+    "dorm": [
+      "dorm_a",
+      "dorm_b"
+    ]
+  },
+  "clusters": [
+    {
+      "id": "dorm",
+      "label": "생활관 A~B동",
+      "chipId": "dorm",
+      "icon": "🛏️",
+      "ids": [
+        "dorm_a",
+        "dorm_b"
+      ],
+      "splitZoom": 1.9,
+      "focusIds": [],
+      "accent": "#818cf8",
+      "toast": "생활관 A~B동을 확대했어요 · 원하는 동을 탭하세요"
+    }
+  ],
+  "presets": [
+    {
+      "id": "plaza",
+      "name": "중앙 광장",
+      "sub": "샘플 프리셋 · 기준 위치",
+      "lat": 37.5199974,
+      "lng": 127.1215,
+      "src": "demo",
+      "head": 350
+    },
+    {
+      "id": "gate",
+      "name": "정문 광장",
+      "sub": "샘플 프리셋 · 남동쪽 입구",
+      "lat": 37.5184341,
+      "lng": 127.1225148,
+      "src": "demo",
+      "head": 320
+    },
+    {
+      "id": "fork",
+      "name": "생활관 갈림길",
+      "sub": "샘플 프리셋 · 서쪽 길",
+      "lat": 37.5199974,
+      "lng": 127.1205577,
+      "src": "demo",
+      "head": 265
+    }
+  ],
+  "places": [
+    {
+      "id": "main",
+      "name": "안내센터",
+      "tag": "1층 안내",
+      "badge": "안내 · 안내센터 · 1층 안내",
+      "desc": "종합 안내데스크 · 분실물 보관 · 수유실",
+      "icon": "🏛️",
+      "lp": "t",
+      "cat": "guide",
+      "zone": "core",
+      "lat": 37.520779,
+      "lng": 127.1215,
+      "src": "demo",
+      "accent": "#22d3ee",
+      "w": 58,
+      "h": 26,
+      "style": "intl",
+      "fp": {
+        "w": 66,
+        "h": 32,
+        "rot": 0
+      }
+    },
+    {
+      "id": "hall",
+      "name": "대강의동",
+      "tag": "중강의실 80석",
+      "badge": "강의 · 대강의동 · 중강의실 80석",
+      "desc": "중강의실 80석 · 세미나실 3실",
+      "icon": "🎓",
+      "lp": "b",
+      "cat": "lecture",
+      "zone": "core",
+      "lat": 37.5210395,
+      "lng": 127.1208476,
+      "src": "demo",
+      "accent": "#fb923c",
+      "w": 56,
+      "h": 24,
+      "style": "hall",
+      "fp": {
+        "w": 62,
+        "h": 30,
+        "rot": -3
+      }
+    },
+    {
+      "id": "library",
+      "name": "도서관",
+      "tag": "열람실 · 자료실",
+      "badge": "학습 · 도서관 · 열람실 120석",
+      "desc": "열람실 120석 · 디지털 자료실 · 스터디룸",
+      "icon": "📚",
+      "lp": "t",
+      "cat": "study",
+      "zone": "core",
+      "lat": 37.5210106,
+      "lng": 127.1221524,
+      "src": "demo",
+      "accent": "#60a5fa",
+      "w": 46,
+      "h": 28,
+      "style": "default",
+      "fp": {
+        "w": 50,
+        "h": 30,
+        "rot": 2
+      }
+    },
+    {
+      "id": "cafeteria",
+      "name": "구내식당",
+      "tag": "점심 11:30~14:00",
+      "badge": "식음 · 구내식당 · 400석",
+      "desc": "직원·방문객 식당 400석 · 카페 병행",
+      "icon": "🍽️",
+      "lp": "b",
+      "cat": "food",
+      "zone": "core",
+      "lat": 37.5201132,
+      "lng": 127.1221161,
+      "src": "demo",
+      "accent": "#34d399",
+      "w": 44,
+      "h": 28,
+      "style": "food",
+      "fp": {
+        "w": 46,
+        "h": 30,
+        "rot": 0
+      }
+    },
+    {
+      "id": "gym",
+      "name": "체육관",
+      "tag": "실내 다목적",
+      "badge": "체육 · 체육관 · 다목적 실내관",
+      "desc": "다목적 체육관 · 배드민턴 4면 · 샤워실",
+      "icon": "🏸",
+      "lp": "b",
+      "cat": "sport",
+      "zone": "core",
+      "lat": 37.5200553,
+      "lng": 127.1207933,
+      "src": "demo",
+      "accent": "#2dd4bf",
+      "w": 58,
+      "h": 38,
+      "style": "gym",
+      "fp": {
+        "w": 66,
+        "h": 48,
+        "rot": 0
+      }
+    },
+    {
+      "id": "stage",
+      "name": "야외공연장",
+      "tag": "500석",
+      "badge": "야외 · 야외공연장 · 500석",
+      "desc": "야외 무대 500석 · 전면 잔디 광장",
+      "icon": "🎪",
+      "lp": "b",
+      "cat": "outdoor",
+      "zone": "outer",
+      "lat": 37.5190131,
+      "lng": 127.1214275,
+      "src": "demo",
+      "accent": "#f472b6",
+      "w": 46,
+      "h": 14,
+      "style": "stage",
+      "fp": {
+        "w": 50,
+        "h": 18,
+        "rot": 0
+      }
+    },
+    {
+      "id": "parking",
+      "name": "주차장",
+      "tag": "방문객 80면",
+      "badge": "주차 · 주차장 · 방문객 80면",
+      "desc": "방문객 주차 80면 · 전기차 충전 2면",
+      "icon": "🅿️",
+      "lp": "t",
+      "cat": "parking",
+      "zone": "core",
+      "lat": 37.5192736,
+      "lng": 127.1225148,
+      "src": "demo",
+      "accent": "#67e8f9",
+      "w": 40,
+      "h": 26,
+      "style": "default",
+      "fp": {
+        "w": 54,
+        "h": 36,
+        "rot": 0
+      },
+      "sm": true
+    },
+    {
+      "id": "dorm_a",
+      "name": "생활관 A동",
+      "tag": "1인실 · 2인실",
+      "badge": "숙박 · 생활관 A동 · 1인실·2인실",
+      "desc": "1인실 30실 · 2인실 20실 · 세탁실",
+      "icon": "🛏️",
+      "lp": "b",
+      "cat": "stay",
+      "zone": "core",
+      "lat": 37.5203158,
+      "lng": 127.1201228,
+      "src": "demo",
+      "accent": "#818cf8",
+      "w": 40,
+      "h": 16,
+      "style": "dorm",
+      "fp": {
+        "w": 52,
+        "h": 20,
+        "rot": 0
+      },
+      "minZR": 1.9,
+      "short": "A"
+    },
+    {
+      "id": "dorm_b",
+      "name": "생활관 B동",
+      "tag": "4인실 · 온돌방",
+      "badge": "숙박 · 생활관 B동 · 4인실·온돌방",
+      "desc": "4인실 24실 · 온돌방 4실",
+      "icon": "🛏️",
+      "lp": "b",
+      "cat": "stay",
+      "zone": "core",
+      "lat": 37.5198816,
+      "lng": 127.1201228,
+      "src": "demo",
+      "accent": "#818cf8",
+      "w": 36,
+      "h": 14,
+      "style": "dorm",
+      "fp": {
+        "w": 44,
+        "h": 18,
+        "rot": 0
+      },
+      "minZR": 1.9,
+      "short": "B"
+    },
+    {
+      "id": "observatory",
+      "name": "전망대",
+      "tag": "전망 · 휴게",
+      "badge": "전망 · 전망대 · 휴게 데크",
+      "desc": "공원 전망대 · 휴게 데크 · 음수대",
+      "icon": "🔭",
+      "lp": "t",
+      "cat": "view",
+      "zone": "outer",
+      "lat": 37.5215316,
+      "lng": 127.122841,
+      "src": "demo",
+      "accent": "#f59e0b",
+      "w": 16,
+      "h": 14,
+      "style": "observatory",
+      "fp": {
+        "w": 18,
+        "h": 18,
+        "rot": 0
+      }
+    }
+  ],
+  "quickChips": [
+    {
+      "id": "main",
+      "label": "안내센터"
+    },
+    {
+      "id": "hall",
+      "label": "대강의동"
+    },
+    {
+      "id": "cafeteria",
+      "label": "구내식당"
+    },
+    {
+      "id": "dorm",
+      "label": "생활관"
+    },
+    {
+      "id": "gym",
+      "label": "체육관"
+    },
+    {
+      "id": "library",
+      "label": "도서관"
+    },
+    {
+      "id": "stage",
+      "label": "야외공연장"
+    },
+    {
+      "id": "parking",
+      "label": "주차장"
+    },
+    {
+      "id": "observatory",
+      "label": "전망대"
+    }
+  ],
+  "destChips": [
+    {
+      "id": "all",
+      "label": "전체 보기"
+    },
+    {
+      "id": "hall",
+      "label": "대강의동"
+    },
+    {
+      "id": "cafeteria",
+      "label": "구내식당"
+    },
+    {
+      "id": "dorm",
+      "label": "생활관"
+    },
+    {
+      "id": "main",
+      "label": "안내센터"
+    },
+    {
+      "id": "gym",
+      "label": "체육관"
+    },
+    {
+      "id": "stage",
+      "label": "야외공연장"
+    },
+    {
+      "id": "parking",
+      "label": "주차장"
+    }
+  ],
+  "indoorSigns": {
+    "lobby": {
+      "name": "중앙 로비 층별 안내판",
+      "location": "안내센터 1층 로비",
+      "marker": "SAMPLE-1F-LOBBY",
+      "conf": 98,
+      "boardTitle": "샘플 캠퍼스 층별 안내",
+      "boardRows": [
+        [
+          "2F",
+          "세미나실 201~204 · 연결 통로"
+        ],
+        [
+          "1F",
+          "안내데스크 · 카페테리아 · 구내식당 방향"
+        ],
+        [
+          "B1",
+          "주차장 · 물품보관함"
+        ]
+      ],
+      "arrows": [
+        {
+          "arrow": "←",
+          "main": "대강의동 60m",
+          "sub": "1층 로비 지나 왼쪽 복도 끝",
+          "pos": {
+            "x": 27,
+            "y": 56
+          },
+          "accent": "orange"
+        },
+        {
+          "arrow": "↑",
+          "main": "세미나실 201호",
+          "sub": "2층 계단 이용 · 20m",
+          "pos": {
+            "x": 67,
+            "y": 42
+          },
+          "accent": "cyan",
+          "small": true
+        }
+      ]
+    },
+    "corridor": {
+      "name": "복도 갈림길 표지판",
+      "location": "안내센터 1층 중앙 복도 갈림길",
+      "marker": "SAMPLE-1F-CORR",
+      "conf": 97,
+      "boardTitle": "복도 안내",
+      "boardRows": [
+        [
+          "↑",
+          "구내식당 · 카페테리아"
+        ],
+        [
+          "←",
+          "체육관 · 야외공연장"
+        ],
+        [
+          "→",
+          "주차장 · 전망대"
+        ]
+      ],
+      "arrows": [
+        {
+          "arrow": "↑",
+          "main": "구내식당 40m",
+          "sub": "복도 끝 오른쪽 문",
+          "pos": {
+            "x": 50,
+            "y": 43
+          },
+          "accent": "green"
+        },
+        {
+          "arrow": "←",
+          "main": "체육관 55m",
+          "sub": "복도 끝 왼쪽",
+          "pos": {
+            "x": 25,
+            "y": 62
+          },
+          "accent": "cyan",
+          "small": true
+        }
+      ]
+    },
+    "room": {
+      "name": "세미나실 호실 표지판",
+      "location": "대강의동 2층 201호 앞",
+      "marker": "SAMPLE-2F-201",
+      "conf": 99,
+      "boardTitle": "2층 호실 안내",
+      "boardRows": [
+        [
+          "201",
+          "중강의실 (80명)"
+        ],
+        [
+          "202~204",
+          "소강의실"
+        ],
+        [
+          "205",
+          "분임토의실"
+        ]
+      ],
+      "arrows": [
+        {
+          "arrow": "↗",
+          "main": "201호 세미나실",
+          "sub": "오른쪽 앞 12m · 중강의실(80명)",
+          "pos": {
+            "x": 66,
+            "y": 43
+          },
+          "accent": "cyan"
+        },
+        {
+          "arrow": "↑",
+          "main": "분임토의실 205",
+          "sub": "복도 끝 · 18m",
+          "pos": {
+            "x": 31,
+            "y": 62
+          },
+          "accent": "green",
+          "small": true
+        }
+      ]
+    }
+  },
+  "routeGraph": {
+    "version": 7,
+    "meta": {
+      "source": "샘플 보행로 그래프 — 실제 기관에서는 현장에 맞게 수정하세요 (관리자 ⚙️ 경로 편집)",
+      "updated": "2026-12-27",
+      "walkSpeedMpm": 75
+    },
+    "nodes": [
+      {
+        "id": "plaza",
+        "name": "중앙 광장",
+        "kind": "junction",
+        "lat": 37.519997,
+        "lng": 127.1215,
+        "note": "현재 위치 프리셋 · 중앙 광장"
+      },
+      {
+        "id": "gate",
+        "name": "정문 광장",
+        "kind": "junction",
+        "lat": 37.518434,
+        "lng": 127.122515,
+        "note": "현재 위치 프리셋 · 정문 광장"
+      },
+      {
+        "id": "fork",
+        "name": "생활관 갈림길",
+        "kind": "junction",
+        "lat": 37.519997,
+        "lng": 127.120558,
+        "note": "현재 위치 프리셋 · 생활관 갈림길"
+      },
+      {
+        "id": "rd_g1",
+        "name": "정문 도로(남)",
+        "kind": "junction",
+        "lat": 37.517884,
+        "lng": 127.122515
+      },
+      {
+        "id": "rd_e1",
+        "name": "주차장 앞 도로",
+        "kind": "junction",
+        "lat": 37.519274,
+        "lng": 127.122515
+      },
+      {
+        "id": "rd_s_e",
+        "name": "남측 도로(동)",
+        "kind": "junction",
+        "lat": 37.519679,
+        "lng": 127.122515
+      },
+      {
+        "id": "rd_e3",
+        "name": "동측 도로(중)",
+        "kind": "junction",
+        "lat": 37.520345,
+        "lng": 127.122515
+      },
+      {
+        "id": "rd_e4",
+        "name": "동측 도로(북)",
+        "kind": "junction",
+        "lat": 37.521068,
+        "lng": 127.122515
+      },
+      {
+        "id": "rd_e5",
+        "name": "전망대 가는 길",
+        "kind": "junction",
+        "lat": 37.521358,
+        "lng": 127.122696
+      },
+      {
+        "id": "obs_ent",
+        "name": "전망대 입구",
+        "kind": "entrance",
+        "lat": 37.521435,
+        "lng": 127.122841,
+        "placeId": "observatory",
+        "buildingId": "observatory",
+        "short": "입구"
+      },
+      {
+        "id": "rd_n_e",
+        "name": "북측 도로(동)",
+        "kind": "junction",
+        "lat": 37.521474,
+        "lng": 127.122769
+      },
+      {
+        "id": "rd_n_e2",
+        "name": "북측 도로(동2)",
+        "kind": "junction",
+        "lat": 37.521416,
+        "lng": 127.122406
+      },
+      {
+        "id": "rd_n_m",
+        "name": "북측 도로(중)",
+        "kind": "junction",
+        "lat": 37.521416,
+        "lng": 127.121862
+      },
+      {
+        "id": "rd_n_c",
+        "name": "북측 도로(중앙)",
+        "kind": "junction",
+        "lat": 37.521416,
+        "lng": 127.1215
+      },
+      {
+        "id": "rd_n_w1",
+        "name": "북측 도로(서1)",
+        "kind": "junction",
+        "lat": 37.521445,
+        "lng": 127.121228
+      },
+      {
+        "id": "rd_n_w2",
+        "name": "북측 도로(서2)",
+        "kind": "junction",
+        "lat": 37.521445,
+        "lng": 127.120848
+      },
+      {
+        "id": "rd_n_w3",
+        "name": "북측 도로(서3)",
+        "kind": "junction",
+        "lat": 37.521445,
+        "lng": 127.120322
+      },
+      {
+        "id": "p_n1",
+        "name": "광장 북측 길",
+        "kind": "path",
+        "lat": 37.520403,
+        "lng": 127.1215
+      },
+      {
+        "id": "p_n2",
+        "name": "안내센터 북측 길",
+        "kind": "path",
+        "lat": 37.521014,
+        "lng": 127.1215
+      },
+      {
+        "id": "p_nw1",
+        "name": "대강의동 남동길",
+        "kind": "path",
+        "lat": 37.520924,
+        "lng": 127.121138
+      },
+      {
+        "id": "p_ne1",
+        "name": "도서관 남서길",
+        "kind": "path",
+        "lat": 37.520895,
+        "lng": 127.121826
+      },
+      {
+        "id": "p_ne2",
+        "name": "도서관 남측 길",
+        "kind": "path",
+        "lat": 37.521011,
+        "lng": 127.122152
+      },
+      {
+        "id": "p_ne3",
+        "name": "도서관 남동길",
+        "kind": "path",
+        "lat": 37.521213,
+        "lng": 127.122406
+      },
+      {
+        "id": "p_ne0",
+        "name": "광장 북동길",
+        "kind": "path",
+        "lat": 37.520403,
+        "lng": 127.121851
+      },
+      {
+        "id": "main_e_side",
+        "name": "안내센터 동측 길",
+        "kind": "path",
+        "lat": 37.520652,
+        "lng": 127.121851
+      },
+      {
+        "id": "main_front",
+        "name": "안내센터 정문(광장 방면)",
+        "kind": "entrance",
+        "lat": 37.520652,
+        "lng": 127.1215,
+        "placeId": "main",
+        "buildingId": "main",
+        "floor": 1,
+        "short": "정문"
+      },
+      {
+        "id": "main_lobby",
+        "name": "안내센터 1층 로비",
+        "kind": "indoor",
+        "lat": 37.520716,
+        "lng": 127.1215,
+        "buildingId": "main",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "정문 바로 앞 로비 · 안내데스크",
+        "checkpoint": true,
+        "defaultDest": "hall"
+      },
+      {
+        "id": "main_corridor",
+        "name": "안내센터 1층 중앙 복도",
+        "kind": "indoor",
+        "lat": 37.520842,
+        "lng": 127.1215,
+        "buildingId": "main",
+        "floor": 1,
+        "short": "중앙 복도",
+        "indoorHint": "로비 안쪽 복도 · 후문 방향",
+        "checkpoint": true,
+        "defaultDest": "hall"
+      },
+      {
+        "id": "main_back",
+        "name": "안내센터 후문(북측·대강의동 방면)",
+        "kind": "entrance",
+        "lat": 37.520915,
+        "lng": 127.1215,
+        "placeId": "main",
+        "buildingId": "main",
+        "floor": 1,
+        "short": "후문"
+      },
+      {
+        "id": "main_stairs",
+        "name": "안내센터 중앙 계단",
+        "kind": "stairs",
+        "lat": 37.520847,
+        "lng": 127.121432,
+        "buildingId": "main",
+        "floor": 1,
+        "short": "계단",
+        "indoorHint": "1↔2층 계단"
+      },
+      {
+        "id": "main_elev",
+        "name": "안내센터 엘리베이터 앞",
+        "kind": "indoor",
+        "lat": 37.520833,
+        "lng": 127.121613,
+        "buildingId": "main",
+        "floor": 1,
+        "short": "엘리베이터",
+        "indoorHint": "1층 엘리베이터 홀",
+        "checkpoint": true,
+        "defaultDest": "main_2f_studio"
+      },
+      {
+        "id": "main_2f_hall",
+        "name": "안내센터 2층 복도(계단·엘리베이터 앞)",
+        "kind": "indoor",
+        "lat": 37.520797,
+        "lng": 127.121523,
+        "buildingId": "main",
+        "floor": 2,
+        "short": "2층 복도",
+        "indoorHint": "2층 계단·엘리베이터 홀"
+      },
+      {
+        "id": "main_2f_studio",
+        "name": "안내센터 2층 세미나실 앞",
+        "kind": "indoor",
+        "lat": 37.520734,
+        "lng": 127.121523,
+        "buildingId": "main",
+        "floor": 2,
+        "short": "세미나실",
+        "indoorHint": "2층 세미나실 입구"
+      },
+      {
+        "id": "hall_east",
+        "name": "대강의동 동측 출입구",
+        "kind": "entrance",
+        "lat": 37.52104,
+        "lng": 127.121223,
+        "placeId": "hall",
+        "buildingId": "hall",
+        "floor": 1,
+        "short": "동측 출입구"
+      },
+      {
+        "id": "hall_lobby",
+        "name": "대강의동 1층 로비",
+        "kind": "indoor",
+        "lat": 37.52104,
+        "lng": 127.12099,
+        "buildingId": "hall",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "동측 입구 로비 · 서측 출구 방향",
+        "checkpoint": true,
+        "defaultDest": "main"
+      },
+      {
+        "id": "hall_west",
+        "name": "대강의동 서측 출입구",
+        "kind": "entrance",
+        "lat": 37.52104,
+        "lng": 127.120469,
+        "placeId": "hall",
+        "buildingId": "hall",
+        "floor": 1,
+        "short": "서측 출입구"
+      },
+      {
+        "id": "library_west",
+        "name": "도서관 서측 입구",
+        "kind": "entrance",
+        "lat": 37.521011,
+        "lng": 127.121891,
+        "placeId": "library",
+        "buildingId": "library",
+        "floor": 1,
+        "short": "서측 입구"
+      },
+      {
+        "id": "library_lobby",
+        "name": "도서관 1층 로비",
+        "kind": "indoor",
+        "lat": 37.521011,
+        "lng": 127.122152,
+        "buildingId": "library",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "서측 입구 로비 · 열람실 방향",
+        "checkpoint": true,
+        "defaultDest": "cafeteria"
+      },
+      {
+        "id": "library_east",
+        "name": "도서관 동측 입구",
+        "kind": "entrance",
+        "lat": 37.521011,
+        "lng": 127.122457,
+        "placeId": "library",
+        "buildingId": "library",
+        "floor": 1,
+        "short": "동측 입구"
+      },
+      {
+        "id": "p_sw",
+        "name": "광장 남서길",
+        "kind": "path",
+        "lat": 37.519853,
+        "lng": 127.120956
+      },
+      {
+        "id": "p_w1",
+        "name": "체육관 앞 갈림길",
+        "kind": "path",
+        "lat": 37.519882,
+        "lng": 127.121138
+      },
+      {
+        "id": "gym_east",
+        "name": "체육관 동측 입구(광장 방면)",
+        "kind": "entrance",
+        "lat": 37.520055,
+        "lng": 127.121189,
+        "placeId": "gym",
+        "buildingId": "gym",
+        "floor": 1,
+        "short": "동측 입구"
+      },
+      {
+        "id": "gym_lobby",
+        "name": "체육관 로비",
+        "kind": "indoor",
+        "lat": 37.520055,
+        "lng": 127.120793,
+        "buildingId": "gym",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "동측·서측 입구를 잇는 중앙 로비"
+      },
+      {
+        "id": "gym_west",
+        "name": "체육관 서측 입구(생활관 방면)",
+        "kind": "entrance",
+        "lat": 37.520055,
+        "lng": 127.120396,
+        "placeId": "gym",
+        "buildingId": "gym",
+        "floor": 1,
+        "short": "서측 입구"
+      },
+      {
+        "id": "gym_nw",
+        "name": "체육관 북서 모퉁이",
+        "kind": "junction",
+        "lat": 37.5203,
+        "lng": 127.12039
+      },
+      {
+        "id": "rd_w2",
+        "name": "생활관 방면 도로(중)",
+        "kind": "junction",
+        "lat": 37.520316,
+        "lng": 127.120558
+      },
+      {
+        "id": "rd_w3",
+        "name": "대강의동 서측 도로",
+        "kind": "junction",
+        "lat": 37.520779,
+        "lng": 127.120558
+      },
+      {
+        "id": "rd_s_w",
+        "name": "남측 도로(서)",
+        "kind": "junction",
+        "lat": 37.519679,
+        "lng": 127.120558
+      },
+      {
+        "id": "rd_s_mid",
+        "name": "남측 도로(중앙)",
+        "kind": "junction",
+        "lat": 37.519679,
+        "lng": 127.1215
+      },
+      {
+        "id": "rd_x0_s1",
+        "name": "남측 광장길(남)",
+        "kind": "path",
+        "lat": 37.519332,
+        "lng": 127.1215
+      },
+      {
+        "id": "stage_ent",
+        "name": "야외공연장 입구",
+        "kind": "entrance",
+        "lat": 37.519105,
+        "lng": 127.1215,
+        "placeId": "stage",
+        "buildingId": "stage",
+        "short": "입구"
+      },
+      {
+        "id": "p_e1",
+        "name": "식당 앞 갈림길",
+        "kind": "path",
+        "lat": 37.520055,
+        "lng": 127.121862
+      },
+      {
+        "id": "p_se",
+        "name": "식당 남측길",
+        "kind": "path",
+        "lat": 37.519892,
+        "lng": 127.121953
+      },
+      {
+        "id": "p_e2",
+        "name": "주차장 가는 길",
+        "kind": "path",
+        "lat": 37.519621,
+        "lng": 127.122315
+      },
+      {
+        "id": "cafeteria_w",
+        "name": "구내식당 서측 입구(광장 방면)",
+        "kind": "entrance",
+        "lat": 37.520113,
+        "lng": 127.121834,
+        "placeId": "cafeteria",
+        "buildingId": "cafeteria",
+        "floor": 1,
+        "short": "서측 입구"
+      },
+      {
+        "id": "cafeteria_lobby",
+        "name": "구내식당 1층 로비",
+        "kind": "indoor",
+        "lat": 37.520113,
+        "lng": 127.12201,
+        "buildingId": "cafeteria",
+        "floor": 1,
+        "short": "로비",
+        "indoorHint": "서측 입구 로비 · 배식대 방향",
+        "checkpoint": true,
+        "defaultDest": "main"
+      },
+      {
+        "id": "cafeteria_e",
+        "name": "구내식당 동측 입구(주차장 방면)",
+        "kind": "entrance",
+        "lat": 37.520113,
+        "lng": 127.1224,
+        "placeId": "cafeteria",
+        "buildingId": "cafeteria",
+        "floor": 1,
+        "short": "동측 입구"
+      },
+      {
+        "id": "parking_ent",
+        "name": "주차장 입구",
+        "kind": "entrance",
+        "lat": 37.519454,
+        "lng": 127.122515,
+        "placeId": "parking",
+        "buildingId": "parking",
+        "short": "입구"
+      },
+      {
+        "id": "dorm_a_ent",
+        "name": "생활관 A동 입구(도로 방면)",
+        "kind": "entrance",
+        "lat": 37.520316,
+        "lng": 127.120441,
+        "placeId": "dorm_a",
+        "buildingId": "dorm_a",
+        "floor": 1,
+        "short": "입구"
+      },
+      {
+        "id": "dorm_a_desk",
+        "name": "생활관 A동 1층 안내데스크",
+        "kind": "indoor",
+        "lat": 37.520316,
+        "lng": 127.120164,
+        "buildingId": "dorm_a",
+        "floor": 1,
+        "short": "안내데스크",
+        "indoorHint": "1층 안내데스크 앞 복도",
+        "checkpoint": true,
+        "defaultDest": "cafeteria"
+      },
+      {
+        "id": "dorm_a_west",
+        "name": "생활관 A동 서측 출입구",
+        "kind": "entrance",
+        "lat": 37.520316,
+        "lng": 127.119807,
+        "placeId": "dorm_a",
+        "buildingId": "dorm_a",
+        "floor": 1,
+        "short": "서측 출입구"
+      },
+      {
+        "id": "dorm_b_ent",
+        "name": "생활관 B동 입구",
+        "kind": "entrance",
+        "lat": 37.519882,
+        "lng": 127.120396,
+        "placeId": "dorm_b",
+        "buildingId": "dorm_b",
+        "short": "입구"
+      }
+    ],
+    "edges": [
+      {
+        "from": "plaza",
+        "to": "p_n1",
+        "kind": "walk",
+        "weight": 45.1
+      },
+      {
+        "from": "p_n1",
+        "to": "main_front",
+        "kind": "walk",
+        "weight": 27.7
+      },
+      {
+        "from": "p_n1",
+        "to": "p_ne0",
+        "kind": "walk",
+        "weight": 31.0
+      },
+      {
+        "from": "p_ne0",
+        "to": "main_e_side",
+        "kind": "walk",
+        "weight": 27.7
+      },
+      {
+        "from": "main_e_side",
+        "to": "p_ne1",
+        "kind": "walk",
+        "weight": 27.1
+      },
+      {
+        "from": "p_ne1",
+        "to": "p_n2",
+        "kind": "walk",
+        "weight": 31.6
+      },
+      {
+        "from": "p_n2",
+        "to": "main_back",
+        "kind": "walk",
+        "weight": 11.0
+      },
+      {
+        "from": "p_n2",
+        "to": "p_nw1",
+        "kind": "walk",
+        "weight": 33.5
+      },
+      {
+        "from": "p_nw1",
+        "to": "hall_east",
+        "kind": "walk",
+        "weight": 14.9
+      },
+      {
+        "from": "p_ne1",
+        "to": "library_west",
+        "kind": "walk",
+        "weight": 14.1
+      },
+      {
+        "from": "library_west",
+        "to": "p_ne2",
+        "kind": "walk",
+        "weight": 23.0
+      },
+      {
+        "from": "p_ne2",
+        "to": "p_ne3",
+        "kind": "walk",
+        "weight": 31.7
+      },
+      {
+        "from": "p_ne3",
+        "to": "rd_e4",
+        "kind": "walk",
+        "weight": 18.8
+      },
+      {
+        "from": "rd_e4",
+        "to": "rd_n_e2",
+        "kind": "walk",
+        "weight": 39.9
+      },
+      {
+        "from": "rd_e4",
+        "to": "rd_e3",
+        "kind": "walk",
+        "weight": 80.4
+      },
+      {
+        "from": "rd_e3",
+        "to": "rd_s_e",
+        "kind": "walk",
+        "weight": 74.1
+      },
+      {
+        "from": "rd_s_e",
+        "to": "rd_e1",
+        "kind": "walk",
+        "weight": 45.0
+      },
+      {
+        "from": "rd_e1",
+        "to": "parking_ent",
+        "kind": "walk",
+        "weight": 20.0
+      },
+      {
+        "from": "rd_e1",
+        "to": "gate",
+        "kind": "walk",
+        "weight": 93.4
+      },
+      {
+        "from": "gate",
+        "to": "rd_g1",
+        "kind": "walk",
+        "weight": 61.2
+      },
+      {
+        "from": "rd_e4",
+        "to": "rd_e5",
+        "kind": "walk",
+        "weight": 36.0
+      },
+      {
+        "from": "rd_e5",
+        "to": "obs_ent",
+        "kind": "walk",
+        "weight": 15.4
+      },
+      {
+        "from": "rd_n_e",
+        "to": "rd_n_e2",
+        "kind": "walk",
+        "weight": 32.7
+      },
+      {
+        "from": "rd_n_e",
+        "to": "obs_ent",
+        "kind": "walk",
+        "weight": 7.7
+      },
+      {
+        "from": "rd_n_e2",
+        "to": "rd_n_m",
+        "kind": "walk",
+        "weight": 48.0
+      },
+      {
+        "from": "rd_n_m",
+        "to": "rd_n_c",
+        "kind": "walk",
+        "weight": 31.9
+      },
+      {
+        "from": "rd_n_c",
+        "to": "p_n2",
+        "kind": "walk",
+        "weight": 44.7
+      },
+      {
+        "from": "rd_n_c",
+        "to": "rd_n_w1",
+        "kind": "walk",
+        "weight": 24.2
+      },
+      {
+        "from": "rd_n_w1",
+        "to": "rd_n_w2",
+        "kind": "walk",
+        "weight": 33.5
+      },
+      {
+        "from": "rd_n_w2",
+        "to": "rd_n_w3",
+        "kind": "walk",
+        "weight": 46.4
+      },
+      {
+        "from": "rd_n_w3",
+        "to": "hall_west",
+        "kind": "walk",
+        "weight": 46.9
+      },
+      {
+        "from": "hall_west",
+        "to": "rd_w3",
+        "kind": "walk",
+        "weight": 30.1
+      },
+      {
+        "from": "rd_w3",
+        "to": "rd_w2",
+        "kind": "walk",
+        "weight": 51.5
+      },
+      {
+        "from": "rd_w2",
+        "to": "fork",
+        "kind": "walk",
+        "weight": 35.5
+      },
+      {
+        "from": "rd_w2",
+        "to": "dorm_a_ent",
+        "kind": "walk",
+        "weight": 10.3
+      },
+      {
+        "from": "fork",
+        "to": "dorm_a_ent",
+        "kind": "walk",
+        "weight": 36.9
+      },
+      {
+        "from": "fork",
+        "to": "dorm_b_ent",
+        "kind": "walk",
+        "weight": 19.2
+      },
+      {
+        "from": "fork",
+        "to": "gym_west",
+        "kind": "walk",
+        "weight": 15.7
+      },
+      {
+        "from": "gym_west",
+        "to": "gym_nw",
+        "kind": "walk",
+        "weight": 27.2
+      },
+      {
+        "from": "gym_nw",
+        "to": "rd_w2",
+        "kind": "walk",
+        "weight": 14.9
+      },
+      {
+        "from": "fork",
+        "to": "p_sw",
+        "kind": "walk",
+        "weight": 38.6
+      },
+      {
+        "from": "p_sw",
+        "to": "plaza",
+        "kind": "walk",
+        "weight": 50.6
+      },
+      {
+        "from": "p_sw",
+        "to": "rd_s_w",
+        "kind": "walk",
+        "weight": 40.1
+      },
+      {
+        "from": "fork",
+        "to": "rd_s_w",
+        "kind": "walk",
+        "weight": 35.4
+      },
+      {
+        "from": "rd_s_w",
+        "to": "rd_s_mid",
+        "kind": "walk",
+        "weight": 83.1
+      },
+      {
+        "from": "rd_s_mid",
+        "to": "plaza",
+        "kind": "walk",
+        "weight": 35.4
+      },
+      {
+        "from": "rd_s_mid",
+        "to": "rd_s_e",
+        "kind": "walk",
+        "weight": 89.5
+      },
+      {
+        "from": "rd_s_mid",
+        "to": "rd_x0_s1",
+        "kind": "walk",
+        "weight": 38.6
+      },
+      {
+        "from": "rd_x0_s1",
+        "to": "stage_ent",
+        "kind": "walk",
+        "weight": 25.2
+      },
+      {
+        "from": "rd_s_w",
+        "to": "dorm_b_ent",
+        "kind": "walk",
+        "weight": 26.7
+      },
+      {
+        "from": "plaza",
+        "to": "p_w1",
+        "kind": "walk",
+        "weight": 34.4
+      },
+      {
+        "from": "p_w1",
+        "to": "gym_east",
+        "kind": "walk",
+        "weight": 19.8
+      },
+      {
+        "from": "plaza",
+        "to": "p_e1",
+        "kind": "walk",
+        "weight": 32.6
+      },
+      {
+        "from": "p_e1",
+        "to": "p_se",
+        "kind": "walk",
+        "weight": 19.8
+      },
+      {
+        "from": "p_se",
+        "to": "p_e2",
+        "kind": "walk",
+        "weight": 43.9
+      },
+      {
+        "from": "p_e2",
+        "to": "parking_ent",
+        "kind": "walk",
+        "weight": 25.6
+      },
+      {
+        "from": "p_e2",
+        "to": "rd_s_e",
+        "kind": "walk",
+        "weight": 18.8
+      },
+      {
+        "from": "p_e1",
+        "to": "cafeteria_w",
+        "kind": "walk",
+        "weight": 6.9
+      },
+      {
+        "from": "p_e1",
+        "to": "cafeteria_e",
+        "kind": "walk",
+        "weight": 47.9
+      },
+      {
+        "from": "rd_e3",
+        "to": "cafeteria_e",
+        "kind": "walk",
+        "weight": 27.7
+      },
+      {
+        "from": "main_front",
+        "to": "main_lobby",
+        "kind": "indoor_pass",
+        "weight": 7.1,
+        "label": "안내센터 정문 → 1층 로비"
+      },
+      {
+        "from": "main_lobby",
+        "to": "main_corridor",
+        "kind": "indoor_pass",
+        "weight": 14.0,
+        "label": "로비 → 중앙 복도"
+      },
+      {
+        "from": "main_corridor",
+        "to": "main_back",
+        "kind": "indoor_pass",
+        "weight": 8.1,
+        "label": "중앙 복도 → 후문"
+      },
+      {
+        "from": "main_corridor",
+        "to": "main_stairs",
+        "kind": "walk",
+        "weight": 6.0,
+        "label": "중앙 복도 → 중앙 계단"
+      },
+      {
+        "from": "main_stairs",
+        "to": "main_2f_hall",
+        "kind": "stairs",
+        "weight": 9.8,
+        "label": "중앙 계단 (1층↔2층)"
+      },
+      {
+        "from": "main_corridor",
+        "to": "main_elev",
+        "kind": "indoor_pass",
+        "weight": 10.0,
+        "label": "중앙 복도 → 엘리베이터 홀"
+      },
+      {
+        "from": "main_elev",
+        "to": "main_2f_hall",
+        "kind": "accessible",
+        "weight": 8.9,
+        "label": "엘리베이터 (1층↔2층)"
+      },
+      {
+        "from": "main_2f_hall",
+        "to": "main_2f_studio",
+        "kind": "indoor_pass",
+        "weight": 7.0,
+        "label": "2층 복도 → 세미나실 앞"
+      },
+      {
+        "from": "hall_east",
+        "to": "hall_lobby",
+        "kind": "indoor_pass",
+        "weight": 20.5,
+        "label": "대강의동 동측 입구 → 로비"
+      },
+      {
+        "from": "hall_lobby",
+        "to": "hall_west",
+        "kind": "indoor_pass",
+        "weight": 45.9,
+        "label": "대강의동 로비 → 서측 입구"
+      },
+      {
+        "from": "library_west",
+        "to": "library_lobby",
+        "kind": "indoor_pass",
+        "weight": 23.0,
+        "label": "도서관 서측 입구 → 로비"
+      },
+      {
+        "from": "library_lobby",
+        "to": "library_east",
+        "kind": "indoor_pass",
+        "weight": 26.9,
+        "label": "도서관 로비 → 동측 입구"
+      },
+      {
+        "from": "gym_east",
+        "to": "gym_lobby",
+        "kind": "indoor_pass",
+        "weight": 34.9,
+        "label": "체육관 동측 입구 → 로비"
+      },
+      {
+        "from": "gym_lobby",
+        "to": "gym_west",
+        "kind": "indoor_pass",
+        "weight": 35.0,
+        "label": "체육관 로비 → 서측 입구"
+      },
+      {
+        "from": "cafeteria_w",
+        "to": "cafeteria_lobby",
+        "kind": "indoor_pass",
+        "weight": 15.5,
+        "label": "구내식당 서측 입구 → 로비"
+      },
+      {
+        "from": "cafeteria_lobby",
+        "to": "cafeteria_e",
+        "kind": "indoor_pass",
+        "weight": 34.4,
+        "label": "구내식당 로비 → 동측 입구"
+      },
+      {
+        "from": "dorm_a_ent",
+        "to": "dorm_a_desk",
+        "kind": "indoor_pass",
+        "weight": 24.4,
+        "label": "생활관 A동 입구 → 안내데스크"
+      },
+      {
+        "from": "dorm_a_desk",
+        "to": "dorm_a_west",
+        "kind": "indoor_pass",
+        "weight": 31.5,
+        "label": "안내데스크 → 서측 출입구"
+      }
+    ]
+  },
+  "indoorCheckpoints": [
+    {
+      "id": "main_lobby",
+      "name": "안내센터 1층 로비",
+      "buildingId": "main",
+      "floor": 1,
+      "lat": 37.520716,
+      "lng": 127.1215,
+      "nodeId": "main_lobby",
+      "instructions": "안내센터 정문으로 들어와 바로 앞 로비입니다. 중앙 복도로 직진해 후문으로 나가면 대강의동 방면입니다.",
+      "nextEdges": [
+        {
+          "to": "main_corridor",
+          "turn": "직진",
+          "hint": "중앙 복도 9m"
+        },
+        {
+          "to": "main_front",
+          "turn": "뒤로",
+          "hint": "정문 출구 10m"
+        }
+      ],
+      "defaultDest": "hall"
+    },
+    {
+      "id": "main_elev",
+      "name": "안내센터 엘리베이터 앞 (1층)",
+      "buildingId": "main",
+      "floor": 1,
+      "lat": 37.520833,
+      "lng": 127.121613,
+      "nodeId": "main_elev",
+      "instructions": "1층 엘리베이터 홀입니다. 2층 세미나실은 엘리베이터로 2층에 올라간 뒤 복도 끝 8m입니다.",
+      "nextEdges": [
+        {
+          "to": "main_2f_hall",
+          "turn": "엘리베이터",
+          "hint": "2층 이동 (무장애 · 계단 우회)"
+        },
+        {
+          "to": "main_corridor",
+          "turn": "직진",
+          "hint": "중앙 복도 12m"
+        }
+      ],
+      "defaultDest": "main_2f_studio"
+    },
+    {
+      "id": "main_corridor",
+      "name": "안내센터 1층 중앙 복도",
+      "buildingId": "main",
+      "floor": 1,
+      "lat": 37.520842,
+      "lng": 127.1215,
+      "nodeId": "main_corridor",
+      "instructions": "로비 안쪽 중앙 복도입니다. 직진해 후문으로 나가면 북측 도로·대강의동 방면입니다.",
+      "nextEdges": [
+        {
+          "to": "main_back",
+          "turn": "직진",
+          "hint": "후문 출구 10m"
+        },
+        {
+          "to": "main_lobby",
+          "turn": "뒤로",
+          "hint": "정문 로비 9m"
+        }
+      ],
+      "defaultDest": "hall"
+    },
+    {
+      "id": "hall_lobby",
+      "name": "대강의동 1층 로비",
+      "buildingId": "hall",
+      "floor": 1,
+      "lat": 37.52104,
+      "lng": 127.12099,
+      "nodeId": "hall_lobby",
+      "instructions": "대강의동 1층 로비입니다. 서측 출입구는 직진, 안내센터 방향은 동측 출입구입니다.",
+      "nextEdges": [
+        {
+          "to": "hall_east",
+          "turn": "직진",
+          "hint": "동측 출입구 20m"
+        },
+        {
+          "to": "hall_west",
+          "turn": "직진",
+          "hint": "서측 출입구 46m"
+        }
+      ],
+      "defaultDest": "main"
+    },
+    {
+      "id": "cafeteria_lobby",
+      "name": "구내식당 1층 로비",
+      "buildingId": "cafeteria",
+      "floor": 1,
+      "lat": 37.520113,
+      "lng": 127.12201,
+      "nodeId": "cafeteria_lobby",
+      "instructions": "구내식당 1층 로비입니다. 배식대는 안쪽, 광장 방향은 서측 입구, 주차장 방향은 동측 입구입니다.",
+      "nextEdges": [
+        {
+          "to": "cafeteria_w",
+          "turn": "뒤로",
+          "hint": "서측 입구(광장) 15m"
+        },
+        {
+          "to": "cafeteria_e",
+          "turn": "직진",
+          "hint": "동측 입구(주차장) 35m"
+        }
+      ],
+      "defaultDest": "main"
+    },
+    {
+      "id": "library_lobby",
+      "name": "도서관 1층 로비",
+      "buildingId": "library",
+      "floor": 1,
+      "lat": 37.521011,
+      "lng": 127.122152,
+      "nodeId": "library_lobby",
+      "instructions": "도서관 1층 로비입니다. 열람실은 안쪽, 동측 출입구는 직진입니다.",
+      "nextEdges": [
+        {
+          "to": "library_west",
+          "turn": "뒤로",
+          "hint": "서측 입구 23m"
+        },
+        {
+          "to": "library_east",
+          "turn": "직진",
+          "hint": "동측 입구 27m"
+        }
+      ],
+      "defaultDest": "cafeteria"
+    },
+    {
+      "id": "dorm_a_desk",
+      "name": "생활관 A동 1층 안내데스크",
+      "buildingId": "dorm_a",
+      "floor": 1,
+      "lat": 37.520316,
+      "lng": 127.120164,
+      "nodeId": "dorm_a_desk",
+      "instructions": "생활관 A동 1층 안내데스크 앞입니다. 광장 방향은 동측 입구(도로 방면)입니다.",
+      "nextEdges": [
+        {
+          "to": "dorm_a_ent",
+          "turn": "직진",
+          "hint": "A동 입구 25m"
+        },
+        {
+          "to": "dorm_a_west",
+          "turn": "반대",
+          "hint": "서측 출입구 32m"
+        }
+      ],
+      "defaultDest": "cafeteria"
+    }
+  ]
+}
